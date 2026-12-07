@@ -1,10 +1,14 @@
+<div align="center">
+
 # 🌿 Portofolio Tugas Mata Kuliah PABW
 
-Selamat datang di repositori profil tugas kuliah **Pemrograman Aplikasi Berbasis Web (PABW)** milik Muhammad Alfin Nugraha.
+*Selamat datang di repositori profil tugas kuliah Pemrograman Aplikasi Berbasis Web (PABW) milik Muhammad Alfin Nugraha.*
+
+</div>
 
 ---
 
-### 👨‍🎓 Identitas Mahasiswa
+### 🎓 Identitas Mahasiswa
 
 | Keterangan | Detail Informasi |
 | :--- | :--- |
@@ -15,7 +19,10 @@ Selamat datang di repositori profil tugas kuliah **Pemrograman Aplikasi Berbasis
 | **Mata Kuliah** | Pemrograman Aplikasi Berbasis Web (PABW) |
 
 ---
-*Muhammad Alfin Nugraha © 2026*
+
+<div align="center">
+  <em>Muhammad Alfin Nugraha © 2026</em>
+</div>
 
 
 
