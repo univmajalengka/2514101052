@@ -1,0 +1,17 @@
+RINGKASAN ERROR DAN PERBAIKAN - TUGAS PHP & MYSQL
+
+1. koneksi.php
+   - Masalah: Koneksi ke database belum konsisten atau belum mengecek jika koneksi gagal.
+   - Perbaikan: Menggunakan mysqli_connect($server, $user, $password, $nama_database) dan mengecek if (!$db) dengan mysqli_connect_error().
+
+2. form-daftar.php
+   - Masalah: Atribut action, method, atau name pada elemen form belum sesuai dengan file pemroses dan kolom tabel.
+   - Perbaikan: Menetapkan action="proses-pendaftaran-2.php" dan method="POST", serta menyamakan atribut name (nama, alamat, jenis_kelamin, agama, sekolah_asal, dan tombol daftar).
+
+3. proses-pendaftaran-2.php
+   - Masalah: Belum mengecek apakah tombol daftar diklik atau query INSERT belum sesuai struktur tabel calon_siswa.
+   - Perbaikan: Menambahkan pengecekan isset($_POST['daftar']), mengambil data $_POST, menyertakan koneksi.php, dan menjalankan INSERT INTO calon_siswa (nama, alamat, jenis_kelamin, agama, sekolah_asal).
+
+4. Database & Tabel (pendaftaran_siswa / calon_siswa)
+   - Masalah: Struktur tabel/database belum sesuai kebutuhan form dan proses simpan.
+   - Perbaikan: Menyiapkan database pendaftaran_siswa dan tabel calon_siswa dengan kolom id, nama, alamat, jenis_kelamin, agama, dan sekolah_asal.
